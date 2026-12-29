@@ -16,7 +16,6 @@ def load_data():
 
 def main():
     x,y=load_data()
-    clf = tree.DecisionTreeRegressor(max_depth=None,min_samples_split=2,random_state=0)
     kf=KFold(n_splits=10)
     base_pipeline = make_pipeline(
         MinMaxScaler(),
